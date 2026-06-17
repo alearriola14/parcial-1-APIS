@@ -1,0 +1,32 @@
+node_modules/
+dist/
+coverage/
+.cache/
+.nyc_output/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+*.log
+
+# Lock files (optional)
+# package-lock.json
+# yarn.lock
